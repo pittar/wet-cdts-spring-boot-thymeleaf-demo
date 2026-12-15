@@ -45,8 +45,8 @@
     </dependency>
     <dependency>
       <groupId>ca.canada.ised.wet.cdts</groupId>
-      <artifactId>wet-cdts-spring-boot3-thymeleaf-starter</artifactId>
-      <version>5.0.2-SNAPSHOT</version>
+      <artifactId>wet-cdts-spring-boot4-thymeleaf-starter</artifactId>
+      <version>5.1.3-SNAPSHOT</version>
     </dependency>
     <dependency>
       <groupId>nz.net.ultraq.thymeleaf</groupId>
